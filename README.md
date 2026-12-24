@@ -6,7 +6,7 @@
 * 🤖 AI Engineer/Evaluator
 * 📊 Data Analyst
 * 🎮 Gamer
-
+AI Engineer specializing in cost-efficient, scalable, and measurable LLM agents and workflows. Track record includes deploying production workflows for 200+ live users, cutting input token costs by 50% and latency by 25% with zero quality loss, and running automated evaluations of up to 5,000 cases.
 
 ## Projects
 * [**vibeResume Lite: AI-assisted resume tailoring**](https://github.com/arielyako/vibeResumeLite)
