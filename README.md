@@ -1,6 +1,6 @@
-# Hello, I'm Ariel
-
 <img src="resources/linkedinbanner.jpg" alt="Engineering Software and AI You Can Trust; AI, Data Analysis, Evaluation; Python, JavaScript, SQL">
+
+# WASSSUUUUPPP, I'm Ariel
 
 ## Projects
 ### [**vibeResume Lite: AI-assisted resume tailoring**](https://github.com/arielyako/vibeResumeLite) | *Nov 2026 - present*
