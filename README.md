@@ -25,7 +25,7 @@ Python, JavaScript, SQL
 * Engineered provider-agnostic prompts converting Markdown inventories into tailored resumes, cutting manual writing time from 15 minutes to 10 minutes.
 * Architected a zero-server HTML/JS app with local PII redaction, ensuring 100% privacy when using cloud LLMs.
 
-### [**Mini Media Control**]((https://github.com/arielyako/MiniMediaControl)) | *Oct 2026 - present*
+### [**Mini Media Control**](https://github.com/arielyako/MiniMediaControl) | *Oct 2026 - present*
 * Engineered a C# Windows desktop utility to display universal media on a window with only 32MB of memory usage by minimalistic feature and UI design.
 * Improved or replaced paid features of media streaming application such as youtube music and spotify with zero cost.
 
