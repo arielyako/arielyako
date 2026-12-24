@@ -1,6 +1,6 @@
 # Hello, I'm Ariel
 
-<img src="linkedinbanner.jpg" alt="Engineering Software and AI You Can Trust; AI, Data Analysis, Evaluation; Python, JavaScript, SQL">
+<img src="resources/linkedinbanner.jpg" alt="Engineering Software and AI You Can Trust; AI, Data Analysis, Evaluation; Python, JavaScript, SQL">
 
 ## Projects
 
