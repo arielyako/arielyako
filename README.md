@@ -3,9 +3,9 @@
 # WASSSUUUUPPP, I'm Ariel
 
 ## About Me
-🤖 AI Engineer/Evaluator
-📊 Data Analyst
-🎮 Gamer
+* 🤖 AI Engineer/Evaluator
+* 📊 Data Analyst
+* 🎮 Gamer
 
 
 ## Projects
