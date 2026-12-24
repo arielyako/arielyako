@@ -13,4 +13,5 @@
 * [**Mini Media Control**](https://github.com/arielyako/MiniMediaControl)
 * **AI Electrical Product Recommendation** | *Jan 2026 - Feb 2026*
 * [**LLM-Powered English Learning System Development and Research**](https://github.com/arielyako/NLT_HwangLab_Ariel_EFLConecptMap)
+
 [More project Details-->](https://github.com/arielyako/arielyako/blob/main/projects.md)
